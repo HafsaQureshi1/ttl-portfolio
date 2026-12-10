@@ -206,7 +206,7 @@ h3{font-size:17px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
 .ic-shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1.2s var(--ease)}
 .ic-body{display:flex;flex-direction:column;flex:1;padding:18px 20px 20px}
 .ic-cat{font:600 11.5px var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
-.ic-card h4{margin:0 0 6px;font:700 16px/1.3 var(--font);letter-spacing:-.01em}
+.ic-card h3{margin:0 0 6px;font:700 16px/1.3 var(--font);letter-spacing:-.01em}
 .ic-card p{color:var(--mute);font-size:13px;line-height:1.6;margin-bottom:16px}
 .ic-visit{margin-top:auto;display:inline-flex;align-items:center;gap:7px;font:600 13px var(--font);color:var(--blue-2)}
 .ic-visit svg{transform:rotate(-45deg);transition:transform .4s var(--ease)}
