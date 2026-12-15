@@ -330,7 +330,7 @@ h3{font-size:17px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
 .testi .testi-in{margin-bottom:52px}
 .tq-rows{position:relative;z-index:1;display:grid;gap:22px;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .tq-row{overflow:hidden}
-.tq-track{display:flex;gap:22px;width:max-content;animation:tq 60s linear infinite}
+.tq-track{display:flex;gap:22px;width:max-content;animation:tq 110s linear infinite}
 .tq-row.rev .tq-track{animation-direction:reverse;animation-duration:66s}
 @keyframes tq{to{transform:translateX(calc(-50% - 11px))}}
 .tq{flex:0 0 auto;width:400px;display:flex;flex-direction:column;padding:28px 28px 24px;border-radius:22px;background:linear-gradient(165deg,rgba(14,36,58,.75),rgba(6,16,28,.85));border:1px solid var(--line);transition:border-color .4s,transform .5s var(--ease)}
@@ -340,7 +340,7 @@ h3{font-size:17px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
 .tq figcaption{margin-top:auto;display:flex;align-items:center;gap:12px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mute)}
 .tq figcaption b{display:block;color:#fff;font-size:14.5px;font-weight:700}
 .tq .av{flex:0 0 auto}
-@media (max-width:600px){.tq{width:300px;padding:22px}.tq blockquote{font-size:14px}.tq-track{animation-duration:45s}}
+@media (max-width:600px){.tq{width:300px;padding:22px}.tq blockquote{font-size:14px}.tq-track{animation-duration:80s}}
 @media (prefers-reduced-motion:reduce){.tq-track{animation:none}.tq-row{overflow-x:auto}}
 
 /* ===== CONTACT ===== */
