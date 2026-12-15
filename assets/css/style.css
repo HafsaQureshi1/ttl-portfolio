@@ -91,12 +91,7 @@ h3{font-size:17px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
 .burger[aria-expanded="true"] span:first-child{top:21px;transform:rotate(45deg)}
 .burger[aria-expanded="true"] span:last-child{top:21px;transform:rotate(-45deg)}
 
-/* cursor + grain */
-.cursor{position:fixed;left:0;top:0;z-index:90;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#fff;pointer-events:none;mix-blend-mode:difference;opacity:0;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),opacity .3s}
-.cursor.on{opacity:1}
-.cursor.link{width:44px;height:44px;margin:-22px 0 0 -22px}
-.cursor span{display:none}
-@media (hover:none){.cursor{display:none}}
+/* grain */
 .grain{position:fixed;inset:0;z-index:80;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27160%27 height=%27160%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.85%27 numOctaves=%272%27 stitchTiles=%27stitch%27/%3E%3C/filter%3E%3Crect width=%27100%25%27 height=%27100%25%27 filter=%27url(%23n)%27/%3E%3C/svg%3E")}
 
 /* scroll reveals */
@@ -211,11 +206,11 @@ h3{font-size:17px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
 .ic-card p{color:var(--mute);font-size:13.5px;line-height:1.6}
 .ic-visit{position:absolute;top:20px;right:10px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:0;color:#fff;border:1px solid var(--line-2);transition:background .4s,border-color .4s,color .4s}
 .ic-card:nth-child(-n+2) .ic-visit{top:26px;right:14px;width:50px;height:50px}
-.ic-visit svg{width:14px;height:14px;transform:rotate(-45deg);transition:transform .5s var(--ease)}
+.ic-visit svg{width:16px;height:16px;transform:rotate(-45deg);transition:transform .45s var(--ease)}
 .ic-card:hover{border-color:rgba(63,220,234,.35);transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(20,150,220,.55)}
 .ic-card:hover .ic-shot img{transform:scale(1.03)}
-.ic-card:hover .ic-visit{background:var(--warm);border-color:transparent;color:#03202b}
-.ic-card:hover .ic-visit svg{transform:rotate(0)}
+.ic-card:hover .ic-visit{background:var(--blue);border-color:var(--blue);color:#fff}
+.ic-card:hover .ic-visit svg{transform:rotate(-45deg) translateX(2px)}
 @media (max-width:900px){.intl-grid{grid-template-columns:repeat(2,1fr);gap:16px}.ic-card,.ic-card:nth-child(-n+2){grid-column:span 1}.ic-card:nth-child(-n+2) .ic-body{padding:20px 64px 10px 10px}.ic-card:nth-child(-n+2) h3{font-size:17px}.ic-card:nth-child(-n+2) .ic-visit{top:20px;right:10px;width:44px;height:44px}}
 @media (max-width:600px){.intl-grid{grid-template-columns:1fr}}
 
