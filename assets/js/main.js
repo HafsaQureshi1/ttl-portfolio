@@ -236,6 +236,14 @@
     }).observe(cv);
   }
 
+  /* testimonial marquee pause */
+  const tqBtn = $("#tqPause"), tqRows = $(".tq-rows");
+  if (tqBtn && tqRows) tqBtn.addEventListener("click", () => {
+    const p = tqRows.classList.toggle("paused");
+    tqBtn.setAttribute("aria-pressed", p);
+    tqBtn.setAttribute("aria-label", p ? "Play testimonials" : "Pause testimonials");
+  });
+
   /* testimonial slider (manual + slow auto, pauses on hover) */
   const slides = $$("#tSlides .t-slide");
   if (slides.length) {
