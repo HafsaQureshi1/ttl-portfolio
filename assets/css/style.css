@@ -91,7 +91,11 @@ h3{font-size:17px;line-height:1.35;font-weight:700;letter-spacing:-.01em}
 .burger[aria-expanded="true"] span:first-child{top:21px;transform:rotate(45deg)}
 .burger[aria-expanded="true"] span:last-child{top:21px;transform:rotate(-45deg)}
 
-/* grain */
+/* cursor + grain */
+.cursor{position:fixed;left:0;top:0;z-index:90;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--gold);border:1px solid transparent;pointer-events:none;opacity:0;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background .3s,border-color .3s,opacity .3s}
+.cursor.on{opacity:1}
+.cursor.link{width:40px;height:40px;margin:-20px 0 0 -20px;background:transparent;border-color:rgba(63,220,234,.7)}
+@media (hover:none){.cursor{display:none}}
 .grain{position:fixed;inset:0;z-index:80;pointer-events:none;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27160%27 height=%27160%27%3E%3Cfilter id=%27n%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.85%27 numOctaves=%272%27 stitchTiles=%27stitch%27/%3E%3C/filter%3E%3Crect width=%27100%25%27 height=%27100%25%27 filter=%27url(%23n)%27/%3E%3C/svg%3E")}
 
 /* scroll reveals */

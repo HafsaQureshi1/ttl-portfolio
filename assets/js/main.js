@@ -159,6 +159,26 @@
       art.style.setProperty("--my", (e.clientY / innerHeight - 0.5).toFixed(3));
     });
 
+    /* custom cursor */
+    const cur = $("#cursor");
+    let x = -100, y = -100, cx = -100, cy = -100;
+    addEventListener("pointermove", e => { x = e.clientX; y = e.clientY; cur.classList.add("on"); });
+    document.addEventListener("pointerleave", () => cur.classList.remove("on"));
+    const loop = () => {
+      cx += (x - cx) * 0.2; cy += (y - cy) * 0.2;
+      cur.style.transform = `translate(${cx}px,${cy}px)`;
+      requestAnimationFrame(loop);
+    };
+    loop();
+    $$("[data-cursor]").forEach(el => {
+      el.addEventListener("mouseenter", () => cur.classList.add("view"));
+      el.addEventListener("mouseleave", () => cur.classList.remove("view"));
+    });
+    $$("a:not([data-cursor]),button").forEach(el => {
+      el.addEventListener("mouseenter", () => cur.classList.add("link"));
+      el.addEventListener("mouseleave", () => cur.classList.remove("link"));
+    });
+
     /* magnetic buttons */
     $$(".magnetic").forEach(el => {
       el.addEventListener("pointermove", e => {
